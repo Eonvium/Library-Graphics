@@ -1,0 +1,7 @@
+cd2e77b4e7c2c9b52f2da3aba03c29dd22841712ad5e319c3d82d25edadd24c6  ./ADMISSION-CANDIDATE.tsv
+ad881d55a9569bfa76af5888a3fb065d3509c308763493a6064b0aba0f2f3c25  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+78f1179b838d025e9c26e8fef33f8092f65611444ffa1bfc0cfac6a33511a05a  ./source/libass-0.17.4.tar.xz
+345a82ace2b1768c4609369e56dfecd54ab7b1a989c8a24fd06791eba5836988  ./source/libass-0.17.4.tar.xz.contents.txt
+05fef8f95a1eac07ed6a89c818c61f6fedec115fac2d6190ac105256f52ebdcf  ./source/libass-0.17.4.tar.xz.effective-url.txt
+d5366bf6382645740e98ce07e2aee0d96809d39f8ea93f4820fa1b9b17790cf0  ./source/libass-0.17.4.tar.xz.license-paths.txt

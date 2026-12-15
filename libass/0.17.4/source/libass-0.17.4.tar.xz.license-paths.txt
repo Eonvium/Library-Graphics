@@ -1,0 +1,3 @@
+libass-0.17.4/compare/README.md
+libass-0.17.4/COPYING
+libass-0.17.4/README.md
