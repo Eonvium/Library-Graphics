@@ -1,0 +1,3 @@
+pixman-0.44.2/AUTHORS
+pixman-0.44.2/COPYING
+pixman-0.44.2/README

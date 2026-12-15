@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Graphics
+Library=pixman
+Version=0.44.2
+Upstream=https://cairographics.org/releases/pixman-0.44.2.tar.gz
+ReleaseRef=pixman-0.44.2.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:16:38Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=6349061ce1a338ab6952b92194d1b0377472244208d47ff25bef86fc71973466
+ArchiveBytesPreserved=yes
