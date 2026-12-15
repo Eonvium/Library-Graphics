@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Graphics
+Library=gdk-pixbuf
+Version=2.42.12
+Upstream=https://download.gnome.org/sources/gdk-pixbuf/2.42/gdk-pixbuf-2.42.12.tar.xz
+ReleaseRef=gdk-pixbuf-2.42.12.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:16:44Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=b9505b3445b9a7e48ced34760c3bcb73e966df3ac94c95a148cb669ab748e3c7
+ArchiveBytesPreserved=yes

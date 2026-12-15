@@ -1,0 +1,4 @@
+gdk-pixbuf-2.42.12/COPYING
+gdk-pixbuf-2.42.12/README.md
+gdk-pixbuf-2.42.12/README.msvc
+gdk-pixbuf-2.42.12/gdk-pixbuf/pixops/README
