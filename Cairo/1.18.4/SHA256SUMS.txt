@@ -1,0 +1,7 @@
+ac8195ef53ad8dc983f9f9760457d95192490fdb87d975088f5e684da0189666  ./ADMISSION-CANDIDATE.tsv
+63d21ecd8b41f06d237aeb57bfb9caa10189ac65ba818e9bed6e65f97bea933f  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+445ed8208a6e4823de1226a74ca319d3600e83f6369f99b14265006599c32ccb  ./source/cairo-1.18.4.tar.xz
+fd72eca5ff4cdd0f6c9ec680001527ee679c5c8c9cb3ecc9ebf004cee81f7bb3  ./source/cairo-1.18.4.tar.xz.contents.txt
+1b4286b7dd958518e84f7cc985c7ed1b1f0cd55a22f25508f9342dbce51a7a69  ./source/cairo-1.18.4.tar.xz.effective-url.txt
+c5aae2c5b5a3b3a608e2aaa424c7b16d06324a134b6e5e85081d4b81777b4a0f  ./source/cairo-1.18.4.tar.xz.license-paths.txt
