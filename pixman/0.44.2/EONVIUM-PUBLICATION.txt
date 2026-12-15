@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=6349061ce1a338ab6952b92194d1b0377472244208d47ff25bef86fc71973466
+OriginalReviewPackageSHA256=4457709a1e54a3b3429a24dc4a9bf3665ec61074c3158286d7512fa9432571be
+OriginalReviewPackage=Library-Graphics/pixman-0.44.2-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

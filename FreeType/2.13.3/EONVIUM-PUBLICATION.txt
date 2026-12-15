@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289
+OriginalReviewPackageSHA256=5143b31e7f941363abb851cdf556734a237949370d1afe914febf931a5abae50
+OriginalReviewPackage=Library-Graphics/FreeType-2.13.3-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

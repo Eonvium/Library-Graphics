@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=b9505b3445b9a7e48ced34760c3bcb73e966df3ac94c95a148cb669ab748e3c7
+OriginalReviewPackageSHA256=3b51de6e9ab30248d975dc4843bebf4854dc641bc5ed1728fa7b37959038ff39
+OriginalReviewPackage=Library-Graphics/gdk-pixbuf-2.42.12-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=445ed8208a6e4823de1226a74ca319d3600e83f6369f99b14265006599c32ccb
+OriginalReviewPackageSHA256=d56e3d11b0c963aafda1e6ac861f6db3025cc8cb168dbd08577a4ddc9109bd77
+OriginalReviewPackage=Library-Graphics/Cairo-1.18.4-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

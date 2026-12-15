@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Graphics
+Library=Cairo
+Version=1.18.4
+Upstream=https://cairographics.org/releases/cairo-1.18.4.tar.xz
+ReleaseRef=cairo-1.18.4.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:16:13Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=445ed8208a6e4823de1226a74ca319d3600e83f6369f99b14265006599c32ccb
+ArchiveBytesPreserved=yes
