@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Graphics
+Library=FreeType
+Version=2.13.3
+Upstream=https://download.savannah.gnu.org/releases/freetype/freetype-2.13.3.tar.xz
+ReleaseRef=freetype-2.13.3.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:15:59Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289
+ArchiveBytesPreserved=yes

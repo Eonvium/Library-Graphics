@@ -1,0 +1,7 @@
+9238b49bc017c416534c5a48b533111f417be20327bc3b623efcb1aa8db72625  ./ADMISSION-CANDIDATE.tsv
+53ba60d9e99a6610a6fd6f610879c1d1036cd6a252bfa898a05d9f64252da91e  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289  ./source/freetype-2.13.3.tar.xz
+69911c8f270ff9464c357dad9f6b4800dd0c7e3ee6a922df642aeb94938c24e1  ./source/freetype-2.13.3.tar.xz.contents.txt
+209f55b282457fa2f66a086a4c0b2b1ffc1bdb91f05b2cd28221951f6e65ade3  ./source/freetype-2.13.3.tar.xz.effective-url.txt
+a38bc65fde6caa9076b0f099c42769751f2aeac146a44b8273f623617be9a2ca  ./source/freetype-2.13.3.tar.xz.license-paths.txt

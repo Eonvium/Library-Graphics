@@ -1,0 +1,14 @@
+freetype-2.13.3/docs/README
+freetype-2.13.3/objs/README
+freetype-2.13.3/src/tools/ftrandom/README
+freetype-2.13.3/src/pcf/README
+freetype-2.13.3/src/bdf/README
+freetype-2.13.3/src/gxvalid/README
+freetype-2.13.3/src/gzip/README.freetype
+freetype-2.13.3/builds/mac/README
+freetype-2.13.3/builds/amiga/README
+freetype-2.13.3/builds/atari/README.TXT
+freetype-2.13.3/tests/README.md
+freetype-2.13.3/LICENSE.TXT
+freetype-2.13.3/README.git
+freetype-2.13.3/README
